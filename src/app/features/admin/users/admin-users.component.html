@@ -70,7 +70,7 @@
           </tr>
         } @else {
           @for (user of users(); track trackByUserId($index, user)) {
-            <tr>
+            <tr [class.role-picker-open]="openRoleUserId() === user.id">
               <td>{{ user.username }}</td>
               <td>{{ user.email }}</td>
               <td>
